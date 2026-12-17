@@ -62,7 +62,7 @@
     "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-package-json": "^1.15.0",
     "prettier": "^3.10.3",
-    "typescript": "^5.9.3",
+    "typescript": "^6.0.3",
     "typescript-eslint": "^8.76.0",
     "vitest": "^5.1.2"
   },
